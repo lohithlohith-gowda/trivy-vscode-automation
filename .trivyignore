@@ -1,0 +1,3 @@
+# Accepted risk exceptions (Format: CVE-ID exp:YYYY-MM-DD)
+# Example:
+# CVE-2023-12345 exp:2027-06-01 # Mitigated via GCP VPC ingress firewall rules

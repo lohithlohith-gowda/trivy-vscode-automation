@@ -1,0 +1,12 @@
+﻿# Ignore auto-generated Trivy scan outputs & suggested drafts
+reports/*
+!reports/.gitkeep
+
+# Ignore Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Ignore local environment variables & secrets
+.env

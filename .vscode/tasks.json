@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Docker: Build Local Dev Image",
+      "type": "shell",
+      "command": "docker build -t trivy-demo-app:dev .",
+      "problemMatcher": []
+    },
+    {
+      "label": "2. DevSecOps: Run Trivy Gate & Generate Patch",
+      "type": "shell",
+      "command": "python scripts/remediate.py",
+      "dependsOn": ["1. Docker: Build Local Dev Image"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
